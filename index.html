@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的網站 - 歡迎頁面</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 導航列 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>我的網站</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">首頁</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">關於我們</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">服務項目</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">聯絡我們</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要內容 -->
+    <main>
+        <!-- 首頁區塊 -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>歡迎來到我的網站</h1>
+                <p>這是一個現代化、響應式的網站，為您提供最佳的使用體驗</p>
+                <button class="cta-button">開始探索</button>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-rocket"></i>
+            </div>
+        </section>
+
+        <!-- 關於我們區塊 -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>關於我們</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>我們是一個專業的團隊，致力於提供優質的服務和創新的解決方案。我們的使命是幫助客戶實現他們的目標，並創造卓越的價值。</p>
+                        <p>憑藉多年的經驗和專業知識，我們已經成功為眾多客戶提供了滿意的服務，建立了良好的聲譽和信任關係。</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>100+</h3>
+                            <p>滿意客戶</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>5+</h3>
+                            <p>年經驗</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>客戶支援</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 服務項目區塊 -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2>我們的服務</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-code"></i>
+                        <h3>網站開發</h3>
+                        <p>提供專業的網站設計與開發服務，包含響應式設計和現代化的使用者介面。</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>行動應用</h3>
+                        <p>開發原生和跨平台的行動應用程式，為您的業務提供移動解決方案。</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>數據分析</h3>
+                        <p>利用先進的數據分析技術，幫助您做出明智的商業決策。</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>資訊安全</h3>
+                        <p>提供全面的資訊安全解決方案，保護您的數位資產和客戶資料。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 聯絡我們區塊 -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>聯絡我們</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>地址</h4>
+                                <p>台北市信義區信義路五段150號</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>電話</h4>
+                                <p>+886-2-1234-5678</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>電子郵件</h4>
+                                <p>info@mywebsite.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="您的電子郵件" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="您的訊息" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">發送訊息</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 頁腳 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>我的網站</h3>
+                    <p>致力於提供最優質的服務和創新的解決方案。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>快速連結</h3>
+                    <ul>
+                        <li><a href="#home">首頁</a></li>
+                        <li><a href="#about">關於我們</a></li>
+                        <li><a href="#services">服務項目</a></li>
+                        <li><a href="#contact">聯絡我們</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>聯絡資訊</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 台北市信義區信義路五段150號</p>
+                    <p><i class="fas fa-phone"></i> +886-2-1234-5678</p>
+                    <p><i class="fas fa-envelope"></i> info@mywebsite.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 我的網站. 保留所有權利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
